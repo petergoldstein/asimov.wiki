@@ -14,4 +14,4 @@
   * [Advanced Networking Options](https://github.com/petergoldstein/asimov/wiki/Advanced-Networking-Options)
   * [Thread Safety](https://github.com/petergoldstein/asimov/wiki/Thread-Safety)
 * Contributing
-  * [Running Specs + Linting](Running-Specs---Linting)
+  * [Running Specs + Linting](https://github.com/petergoldstein/asimov/wiki/Running-Specs-and-Linting)
