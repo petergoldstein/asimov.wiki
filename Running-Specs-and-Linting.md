@@ -1,5 +1,9 @@
 ### Running Specs
 
+To ensure correctness `Asimov` includes a comprehensive test suite that is intended to test both "happy path" and error behavior.
+
+This gem aims for ~100% spec coverage, so please make sure to add specs for any new functionality.
+
 The `Asimov` specs can be run in two modes:
 
 1. **Local** - No OpenAI API calls will be made
@@ -12,9 +16,13 @@ To run specs in local mode, do the following:
 1. Run `bin/setup` (you will only need to do this once)
 2. Run `bundle exec rake`
 
+This mode for specs uses [`VCR`](https://github.com/vcr/vcr) cassettes to replay previous responses from the OpenAI API. 
 
+When submitting a PR, please run specs locally or on your fork to ensure that they run green.
 
 ### Linting
+
+To help ensure a consistent style across the gem, `Asimov` includes a linter in its CI pipeline.  Use of a linter not only enforces consistent styling, but also helps ensure against certain classes of error.
 
 `Asimov` uses `Rubocop` for linting, and by default uses the default configuration for all Cops.  New Cops are automatically included.
 
